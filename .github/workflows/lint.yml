@@ -18,7 +18,7 @@ jobs:
     - name: Checkout code
       uses: actions/checkout@v7
     - name: Run linters
-      uses: golangci/golangci-lint-action@v9
+      uses: golangci/golangci-lint-action@v10
       with:
         version: latest
         args: --timeout=5m
